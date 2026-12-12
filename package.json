@@ -37,12 +37,12 @@
     "effect": "^4.2.0"
   },
   "devDependencies": {
-    "@effect/tsgo": "0.74.1",
+    "@effect/tsgo": "0.76.0",
     "@effect/vitest": "4.2.0",
     "@types/node": "^24.19.4",
     "@vitest/coverage-istanbul": "5.1.2",
     "oxfmt": "^0.81.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "rimraf": "^6.1.4",
     "rolldown": "1.4.0",
     "typescript": "^7.0.2",
